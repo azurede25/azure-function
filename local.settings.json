@@ -1,0 +1,13 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "",
+    "FUNCTIONS_WORKER_RUNTIME": "python",
+    "mysql_host": "103.191.209.246",
+    "mysql_user": "jsubthvs_etluser",
+    "mysql_password": "etluser@123",
+    "mysql_database": "jsubthvs_insurancedb",
+    "apikey": "",
+    "inceptezuser_STORAGE": ""
+  }
+}
